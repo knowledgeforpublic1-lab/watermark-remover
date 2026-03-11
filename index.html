@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ═══ Primary SEO ═══ -->
+  <title>Free AI Watermark Remover — Remove Video Watermarks Online Instantly</title>
+  <meta name="description"
+    content="Remove watermarks from videos free online using AI. No upload, no signup, 100% browser-based & private. Supports MP4, WebM, MOV. AI auto-detect, blur, blend & black box modes." />
+  <meta name="keywords"
+    content="watermark remover, remove watermark from video, free watermark remover, online watermark remover, AI watermark remover, video watermark remover, remove logo from video, remove text from video, watermark eraser, ffmpeg watermark" />
+  <meta name="author" content="Watermark Remover App" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="theme-color" content="#0b111e" />
+
+  <!-- ═══ PWA Manifest ═══ -->
+  <link rel="manifest" href="/manifest.json" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="WM Remover" />
+
+  <!-- ═══ Canonical URL (update after deploying) ═══ -->
+  <!-- <link rel="canonical" href="https://your-domain.com/" /> -->
+
+  <!-- ═══ Open Graph (Facebook, WhatsApp, LinkedIn, Discord) ═══ -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Free AI Watermark Remover — Remove Video Watermarks Instantly" />
+  <meta property="og:description"
+    content="Remove watermarks from any video for free. AI-powered, runs 100% in your browser — no uploads, no signup, total privacy. Supports MP4, WebM & MOV." />
+  <meta property="og:site_name" content="AI Watermark Remover" />
+  <meta property="og:locale" content="en_US" />
+  <!-- <meta property="og:url" content="https://your-domain.com/" /> -->
+  <!-- <meta property="og:image" content="https://your-domain.com/og-image.png" /> -->
+  <!-- <meta property="og:image:width" content="1200" /> -->
+  <!-- <meta property="og:image:height" content="630" /> -->
+
+  <!-- ═══ Twitter Card ═══ -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Free AI Watermark Remover — Remove Video Watermarks Instantly" />
+  <meta name="twitter:description"
+    content="Remove watermarks from videos free online. AI-powered, 100% in-browser, no upload needed. Private & instant." />
+  <!-- <meta name="twitter:image" content="https://your-domain.com/og-image.png" /> -->
+  <!-- <meta name="twitter:site" content="@yourhandle" /> -->
+
+  <!-- ═══ Favicon ═══ -->
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✂️</text></svg>" />
+  <link rel="apple-touch-icon" href="/icon-512.png" />
+
+  <!-- ═══ Preconnect for performance ═══ -->
+  <link rel="preconnect" href="https://unpkg.com" crossorigin />
+  <link rel="dns-prefetch" href="https://unpkg.com" />
+
+  <!-- ═══ JSON-LD Structured Data (Google Rich Results) ═══ -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "AI Watermark Remover",
+      "url": "https://your-domain.com/",
+      "description": "Free AI-powered tool to remove watermarks from videos directly in your browser. No upload, no signup, 100% private.",
+      "applicationCategory": "MultimediaApplication",
+      "operatingSystem": "Any (Browser-based)",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "featureList": [
+        "AI auto-detect watermarks",
+        "Blur mode",
+        "AI Blend mode (delogo)",
+        "Black box mode",
+        "Video upscaling (1080p, 4K, 2x)",
+        "100% browser-based processing",
+        "No file upload to server",
+        "Supports MP4, WebM, MOV",
+        "Logo-based template matching"
+      ],
+      "screenshot": "https://your-domain.com/og-image.png",
+      "softwareVersion": "1.0.0",
+      "creator": {
+        "@type": "Organization",
+        "name": "Watermark Remover App"
+      }
+    }
+  </script>
+</head>
+
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/main.tsx"></script>
+
+  <!-- ═══ Service Worker Registration ═══ -->
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('/sw.js').then((reg) => {
+          console.log('[SW] Registered:', reg.scope);
+        }).catch((err) => {
+          console.warn('[SW] Registration failed:', err);
+        });
+      });
+    }
+  </script>
+</body>
+
+</html>

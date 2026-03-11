@@ -1,0 +1,26 @@
+{
+    "name": "AI Watermark Remover — Remove Video Watermarks Free",
+    "short_name": "WM Remover",
+    "description": "Remove watermarks from videos free using AI. 100% browser-based, no upload, total privacy.",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#0b111e",
+    "theme_color": "#0b111e",
+    "orientation": "any",
+    "categories": [
+        "multimedia",
+        "utilities",
+        "productivity"
+    ],
+    "icons": [
+        {
+            "src": "/icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any maskable"
+        }
+    ],
+    "screenshots": [],
+    "lang": "en",
+    "dir": "ltr"
+}
